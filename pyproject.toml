@@ -1,0 +1,30 @@
+[project]
+name = "aprendizaje-automatico-portafolio"
+version = "0.1.0"
+description = "Portafolio de notebooks de Aprendizaje Automatico: clasificacion, audio, NLP y aprendizaje por refuerzo."
+readme = "README.md"
+requires-python = ">=3.10,<3.11"
+dependencies = [
+    "ipykernel>=6.29.0",
+    "jupyterlab>=4.2.0",
+    "notebook>=7.2.0",
+    "numpy>=1.23,<1.27",
+    "pandas>=1.5,<2.3",
+    "matplotlib>=3.7,<3.10",
+    "scikit-learn>=1.2,<1.6",
+    "scikit-image>=0.20,<0.25",
+    "scipy>=1.10,<1.14",
+    "librosa>=0.10,<0.11",
+    "tensorflow==2.10.1",
+    "tensorflow-io-gcs-filesystem==0.27.0 ; sys_platform == 'win32'",
+    "tensorflow-datasets==4.8.3",
+    "gym==0.23.1",
+    "gymnasium>=0.29,<1.0",
+    "xgboost>=1.7,<2.1",
+    "tqdm>=4.66,<5",
+    "kagglehub>=0.2,<0.4",
+    "ipywidgets>=8.1,<9"
+]
+
+[tool.uv]
+package = false
